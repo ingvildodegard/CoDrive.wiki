@@ -1,6 +1,7 @@
 Welcome to the CoDrive wiki!
 
 What you need to do:
+* Sign in to Cloud 9
 * Check out the CoDrive project in Cloud 9
 * Create a folder called "data" in the root of the project
 * In a cloud 9 terminal, run: `mongod --bind_ip=$IP --dbpath=data --nojournal --rest "$@"` to start the database
