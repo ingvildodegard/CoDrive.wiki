@@ -1,5 +1,8 @@
 Welcome to the CoDrive wiki!
 
-
-1. Created a Node JS project in Cloud 9
-2. Added this project to github, using [this description](http://lepidllama.net/blog/how-to-push-an-existing-cloud9-project-to-github/)
+What you need to do:
+* Check out the CoDrive project in Cloud 9
+* Create a folder called "data" in the root of the project
+* In a cloud 9 terminal, run: `mongod --bind_ip=$IP --dbpath=data --nojournal --rest "$@"` to start the database
+* Start the application by running `npm start`
+* Open the application in a web browser: https://codrive-ingvild1976-1.c9.io (replace ingvild1976 with your username)
