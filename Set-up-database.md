@@ -12,3 +12,4 @@ Some useful commands:
 * show dbs
 * show collections
 * db.collection.find()
+* db.collection.drop()
