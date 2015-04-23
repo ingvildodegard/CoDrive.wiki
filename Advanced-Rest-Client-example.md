@@ -1,0 +1,1 @@
+Example of data to send in rest-service: `user=inod&first_name=Ingvild&last_name=Ødegård&email=inod@statoil.com&phone=123
