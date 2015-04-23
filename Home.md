@@ -9,3 +9,4 @@ What you need to do:
 * Run `npm install`
 * Start the application by running `npm start`
 * Open the application in a web browser: https://codrive-ingvild1976-1.c9.io (replace ingvild1976 with your username)
+* Use [Advanced Rest Client](chrome-extension://hgmloofddffdnphfgcellkdfbfbjeloo/RestClient.html) to post rest calls. [Example](Advanced Rest Client example)
